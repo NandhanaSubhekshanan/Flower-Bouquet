@@ -1,38 +1,114 @@
-.App {
+.container {
+  padding: 20px;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #fafafa;
+  max-width: 700px;
+  margin: 40px auto;
+}
+
+h2 {
+  color: #b30059;
   text-align: center;
+  margin-bottom: 25px;
+  font-size: 1.8rem;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+
+.card {
+  background: #fff;
+  border: 2px solid #b30059;  
+  border-radius: 12px;
+  padding: 18px;
+  margin-bottom: 25px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+  position: relative;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 12px rgba(0, 0, 0, 0.12);
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+
+.card h4 {
+  position: absolute;
+  top: -14px;
+  left: 15px;
+  background: #fff;
+  padding: 0 10px;
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: #b30059;
+  border-radius: 6px;
+  border: 1px solid #b30059;
 }
 
-.App-link {
-  color: #61dafb;
+label {
+  display: block;
+  margin: 6px 0;
+  cursor: pointer;
+  font-size: 0.95rem;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+select,
+button {
+  padding: 10px 14px;
+  margin-top: 10px;
+  font-size: 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+  width: 100%;
+}
+
+select:focus {
+  border-color: #b30059;
+}
+
+button {
+  background: #b30059;
+  color: #fff;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: background 0.25s ease;
+}
+
+button:hover {
+  background: #e60073;
+}
+
+.error {
+  color: red;
+  font-weight: 600;
+  margin-top: 10px;
+}
+
+.breakdown {
+  margin-top: 80px;
+  padding: 15px;
+  border: 2px dashed #b30059;
+  border-radius: 10px;
+  background: #fff;
+}
+
+.breakdown h4 {
+  margin-bottom: 10px;
+  font-size: 1.15rem;
+  color: #222;
+}
+
+.breakdown ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.breakdown li {
+  background: #f8f8f8;
+  padding: 8px 12px;
+  margin: 6px 0;
+  border-radius: 6px;
+  font-size: 0.95rem;
 }
